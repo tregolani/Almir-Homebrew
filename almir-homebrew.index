@@ -10,6 +10,7 @@
   </info>
   <files>
 	<file name="almir-source.xml" url="https://raw.githubusercontent.com/tregolani/Almir-Homebrew/master/almir-source.xml" />
+	<file name="almir-creatures.xml" url="https://raw.githubusercontent.com/tregolani/Almir-Homebrew/master/almir-creatures.xml" />
 	<file name="almir-unique-pc-items-abilities.xml" url="https://raw.githubusercontent.com/tregolani/Almir-Homebrew/master/almir-unique-pc-items-abilities.xml" />
 	<file name="almir-artificer-alchemist.xml" url="https://raw.githubusercontent.com/tregolani/Almir-Homebrew/master/almir-artificer-alchemist.xml" />
 	<file name="almir-artificer-artillerist.xml" url="https://raw.githubusercontent.com/tregolani/Almir-Homebrew/master/almir-artificer-artillerist.xml" />

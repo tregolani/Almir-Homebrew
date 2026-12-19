@@ -4,7 +4,7 @@
     <name>Tales of Mir Homebrew: Unique PC Items and Abilities</name>
     <description>A collection of unique items and abilities given to the PCs of the Tales of Mir campaign to represent their connection to an element of their personal backstories.</description>
     <author>Salty Coffee</author>
-    <update version="0.3.14">
+    <update version="0.3.15">
       <file name="almir-unique-pc-items-abilities.xml" url="https://raw.githubusercontent.com/tregolani/Almir-Homebrew/master/almir-unique-pc-items-abilities.xml" />
     </update>
   </info>
@@ -854,7 +854,7 @@
 		</sheet>
 	</element>
 
-<!-- Session 123+ Abilities/Upgrades -->
+<!-- Session 123 Abilities/Upgrades -->
 	<element name="Mind of the Void (Exalted)" type="Magic Item" source="Tales of Mir Homebrew Collection" id="ID_ALMIR_UNIQUE_MIND_OF_THE_VOID_STAGE3">
 		<description>
 			<div class="sidebar">
@@ -1306,6 +1306,78 @@
 		<sheet>
 			<description>For every 10 damage you take for another creature, your AC increases by 1 for the next minute, up to a maximum of +{{charisma:modifier}}.</description>
 		</sheet>
+	</element>
+
+<!-- Session 148 Abilities -->
+	<element name="Elysian Sapling (Awakened)" type="Feat" source="Tales of Mir Homebrew Collection" id="ID_ALMIR_FEAT_UNIQUE_ELYSIAN_SAPLING_STAGE_1">
+		<description>
+			<div class="sidebar" style="margin-bottom:5px">
+				<p>Driven from his hometown of Silversage by White Order forces intent on securing all possible resources to fuel their divinely-mandated conquest of Mir, Amos Elderspirit joined with a curious expedition of fugitives fleeing southward for less hostile lands. However, their leader—the former White Order Executor Heydrin Roshan—was informed of a prophesy heralding the return of the Cursebreakers, the famous hero troupe which vanished in the wake of the Crimson Moon over a year prior, and turned the small armada on a course for the cursed continent of Chultmir. There, following strange eruptions of light over the jungle, emerged the very same heroes, and Amos requested to join their number in hopes they might help him find his lost mentor and liberate his hometown.</p>
+				<p class="indent">Their journey led to Jerirag, a city under siege by a horde of newly-sentient automatons and occupied by White Order forces. In their attempts to liberate the city from both occupiers, the Cursebreakers were thrust into the past...and then into the realm of Heren, the supposedly-dead Goddess of Order. As Hildie offered herself up to become Heren's Chosen, Amos felt his celestial powers—granted to him through the celestial magics of the angel Eremiel—surge with potential. Eager to prove himself, Amos grasped this growing power and brought it to bear as a protective ward, taking the form of a radiant potato sapling, to aid and shield his strange new companions.</p>
+			</div>
+			<h6><b>Elysian Sapling</b></h6>
+			<p>Calling upon the divine light of Lathander as a Bonus Action, a holy seed sprouts at a point you can see within 60 feet, quickly growing into a glowing potato stalk topped with a sprig of pale flowers. The stalk lasts for 1 minute, has an Armor Class equal to 12 plus your Charisma modifier, a number of Hit Points equal to five times your Paladin level plus your Charisma modifier, Immunity to Psychic and Radiant damage, and Immunity to all conditions. Additionally, the stalk supports a single golden potato buried in the ground directly beneath it; this potato has a pool of Hit Points equal to your Charisma modifier, and it cannot be targeted or harmed in any way. If the stalk is ever more than 100 feet away from you, it immediately drops to 0 Hit Points and withers away to dust.</p> 
+			<p style="margin-bottom:5px"><b><i>Nimbus of Dawn.</i></b> For the duration, the stalk sheds Bright Light in a 10-foot Emanation, and Dim Light for an additional 5 feet. Whenever a creature enters the Emanation or starts its turn there, choose one of the following effects (no action required):</p>
+			<p style="margin-left:3em; margin-bottom:-15px"><b>Fortifying Ward.</b> The creature gains the benefits of your <i>Aura of Protection</i>, and counts as a viable target for your <i>Aura of the Guardian</i>. At the start of each of its turns, it regains a number of Hit Points equal to 1d8 plus your Charisma modifier. Whenever the creature takes damage while in the Emanation, reduce the damage taken by your Charisma modifier, and the potato's pool of Hit Points increases by an equal amount.</p>
+			<p style="margin-left: 3em; margin-bottom:15px"><b>Reaping Light.</b> Whenever the creature takes damage while in the Emanation, it takes additional Radiant damage equal to 1d6 plus your Charisma modifier.</p>
+			<p class="indent" style="margin-bottom:5px">At the end of each of your turns, you can choose to do one of the following:</p>
+			<p style="margin-left:3em; margin-bottom:-15px"><b>Replant.</b> You can magically move the stalk up to 30 feet; this movement does not provoke Opportunity Attacks.</p>
+			<p style="margin-left:3em; margin-bottom:15px"><b>Bolster.</b> Increase the radius of the stalk's Emanation by 5 feet, and increase the potato's pool of Hit Points by an amount equal to your Charisma modifier.</p>
+			<p><b><i>Aegis of the Harvest.</i></b> When a creature in the stalk's Emanation is about to take damage, you can take a Reaction to harvest the stored energy of the stalk's potato into a flash of protective and rejuvenating light. Before the damage is applied, the target gains a number of Temporary Hit Points equal to the total Hit Point pool of the potato, and immediately regains one expended spell slot or class resource of their choice. The level of the spell slot cannot exceed your current highest available spell slot. Once you use this Reaction, the stalk withers to dust.</p>
+			<p>Once you have summoned the stalk, you must finish a Short Rest before you can summon it again.</p>
+		</description>
+		<sheet alt="Elysian Sapling" action="Action" usage="1/Short Rest">
+			<description>a glowing potato stalk sprouts at a point you can see within 60 feet. The stalk lasts for 1 minute with the following properties: {{sapling:ac}}AC, {{sapling:hp}} HPs, Immunity to Psychic and Radiant damage, and Immunity to all conditions. Additionally, the stalk supports a single golden potato buried in the ground directly beneath it; this potato has a pool of {{charisma:modifier}} HPs, and it cannot be targeted or harmed in any way. If the stalk is ever more than 100 feet away from you, it immediately drops to 0 Hit Points and withers away to dust.</description>
+		</sheet>
+		<rules>
+			<select type="Feat Feature" name="Nimbus of Dawn" supports="ToM Nimbus of Dawn" default="ID_ALMIR_UNIQUE_ELYSIAN_SAPLING_NIMBUS_OF_DAWN"/>
+			<select type="Feat Feature" name="Aegis of the Harvest" supports="ToM Aegis of the Harvest" default="ID_ALMIR_UNIQUE_ELYSIAN_SAPLING_AEGIS_OF_THE_HARVEST" />
+			
+			<stat name="sapling:ac" value="12" bonus="base"/>
+			<stat name="sapling:ac" value="charisma:modifier" bonus="ability"/>
+			
+			<stat name="sapling:hp" value="level:paladin"/> 
+			<stat name="sapling:hp" value="level:paladin"/> 
+			<stat name="sapling:hp" value="level:paladin"/> 
+			<stat name="sapling:hp" value="level:paladin"/> 
+			<stat name="sapling:hp" value="level:paladin"/> 
+			<stat name="sapling:hp" value="charisma:modifier"/> 
+		</rules>
+	</element>
+	<element name="Nimbus of Dawn" type="Feat Feature" source="Tales of Mir Homebrew Collection" id="ID_ALMIR_UNIQUE_ELYSIAN_SAPLING_NIMBUS_OF_DAWN">
+		<compendium display="false"/>
+		<supports>ToM Nimbus of Dawn</supports>
+		<description>
+			<p>For the duration, the stalk sheds Bright Light in a 10-foot Emanation, and Dim Light for an additional 5 feet. Whenever a creature enters the Emanation or starts its turn there, choose one of the following effects (no action required):</p>
+			<p style="text-indent: -1em; margin-left: 1em; margin-bottom:-15px"><b>Fortifying Ward.</b> The creature gains the benefits of your <i>Aura of Protection</i>, and counts as a viable target for your <i>Aura of the Guardian</i>. At the start of each of its turns, it regains a number of Hit Points equal to 1d8 plus your Charisma modifier. Whenever the creature takes damage while in the Emanation, reduce the damage taken by your Charisma modifier, and the potato's pool of Hit Points increases by an equal amount.</p>
+			<p style="text-indent: -1em; margin-left: 1em; margin-bottom:5px"><b>Reaping Light.</b> Whenever the creature takes damage while in the Emanation, it takes additional Radiant damage equal to 1d6 plus your Charisma modifier.</p>
+			<p class="indent">At the end of each of your turns, you can choose to do one of the following:</p>
+			<p style="text-indent: -1em; margin-left: 1em; margin-bottom:-15px"><b>Replant.</b> You can magically move the stalk up to 30 feet; this movement does not provoke Opportunity Attacks.</p>
+			<p style="text-indent: -1em; margin-left: 1em; margin-bottom:5px"><b>Bolster.</b> Increase the radius of the stalk's Emanation by 5 feet, and increase the potato's pool of Hit Points by an amount equal to your Charisma modifier.</p>
+		</description>
+		<sheet>
+			<description>The stalk sheds Bright Light in a 10-ft. Emanation and Dim Light for an additional 5ft. Whenever a creature enters the Emanation or starts its turn there, choose one of the following effects (no action required): &#13;
+			• Fortifying Ward: The creature gains the benefits of your Aura of Protection and counts as a viable target for your Aura of the Guardian. At the start of each of its turns, it regain 1d8+{{charisma:modifier}} HPs. Additionally, whenever the creature takes damage while in the Emanation, reduce the damage taken by {{charisma:modifier}}, and increase the potato's pool of HPs by an equal amount. &#13;
+			• Reaping Light: Whenever the creature takes damage while in the Emanation, it takes 1d6+{{charisma:modifier}} additional Radiant damage. &#13;
+			At the end of each of your turns, you can choose to either teleport the stalk up to 30ft. to a point you can see, or increase the radius of its Emanation by 5ft and the HPs of the potato by {{charisma:modifier}}.</description>
+		</sheet>
+	</element>
+	<element name="Aegis of the Harvest" type="Feat Feature" source="Tales of Mir Homebrew Collection" id="ID_ALMIR_UNIQUE_ELYSIAN_SAPLING_AEGIS_OF_THE_HARVEST">
+		<compendium display="false"/>
+		<supports>ToM Aegis of the Harvest</supports>
+		<description>
+			<p>When a creature in the stalk's Emanation is about to take damage, you can take a Reaction to harvest the stored energy of the stalk's potato into a flash of protective and rejuvenating light. Before the damage is applied, the target gains a number of Temporary Hit Points equal to the total Hit Point pool of the potato, and immediately regains one expended spell slot or class resource of their choice; the level of the spell slot cannot exceed your current highest available spell slot. Once you use this Reaction, the stalk withers to dust.</p>
+		</description>
+		<sheet action="Reaction">
+			<description>When a creature in the stalk's Emanation is about to take damage, you can harvest the stored energy of the stalk's potato into a flash of protective and rejuvenating light. Before the damage is applied, the creature gains a number of THPs equal to the total HP pool of the potato, and immediately regains one expended spell slot or class resource of their choice. The level of the spell slot cannot exceed {{aegis-of-the-harvest:spell-slot-size}}. Once you use this Reaction, the stalk withers to dust.</description>
+		</sheet>
+		<rules>
+			<stat name="aegis-of-the-harvest:spell-slot-size" value="1" bonus="base" requirements="[level:paladin:1]"/>
+			<stat name="aegis-of-the-harvest:spell-slot-size" value="2" bonus="base" requirements="[level:paladin:5]"/>
+			<stat name="aegis-of-the-harvest:spell-slot-size" value="3" bonus="base" requirements="[level:paladin:9]"/>
+			<stat name="aegis-of-the-harvest:spell-slot-size" value="4" bonus="base" requirements="[level:paladin:13]"/>
+			<stat name="aegis-of-the-harvest:spell-slot-size" value="5" bonus="base" requirements="[level:paladin:17]"/>
+		</rules>
 	</element>
 
 <!-- Future Session Abilities/Upgrades -->

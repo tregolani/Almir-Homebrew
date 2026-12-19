@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Creatures</name>
+		<description>Creature statblocks from the Tales of Mir Homebrew Collection.</description>
+		<update version="0.0.1">
+			<file name="almir-creatures.xml" url="https://raw.githubusercontent.com/tregolani/Almir-Homebrew/master/almir-creatures.xml" />
+		</update>
+	</info>
+
+	<element name="The Golden Bean" type="Companion" source="Tales of Mir Homebrew Collection" id="ID_ALMIR_COMPANION_GOLDEN_BEAN">
+		<compendium display="false" />
+		<supports>Familiar</supports>
+		<setters>
+			<set name="size">Tiny</set>
+			<set name="type">Celestial</set>
+			<set name="alignment">Chaotic Feline</set>
+			<set name="ac">12</set>
+			<set name="hp">5 (2d4)</set>
+			<set name="speed">40 ft., Climb 30ft., Fly 40 ft.</set>
+			<set name="strength">3</set>
+			<set name="dexterity">15</set>
+			<set name="constitution">10</set>
+			<set name="intelligence">11</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">12</set>
+			<set name="skills">Perception +5, Stealth +4</set>
+			<set name="immunities">Poison</set>
+			<set name="conditionImmunities">Poisoned</set>
+			<set name="senses">Darkvision 60ft., Passive Perception 15</set>
+			<set name="languages">Common</set>
+			<set name="challenge">0</set>
+			<set name="proficiency">2</set>
+			<set name="traits">ID_ALMIR_COMPANION_TRAIT_GOLDEN_BEAN_DETECT_INVISIBILITY,ID_ALMIR_COMPANION_TRAIT_GOLDEN_BEAN_KEEN_SMELL,ID_ALMIR_COMPANION_TRAIT_GOLDEN_BEAN_POISON_SENSE</set>
+			<set name="actions">ID_ALMIR_COMPANION_ACTION_GOLDEN_BEAN_CLAWS</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="12" bonus="base" />
+			<stat name="companion:hp:max" value="5" bonus="base" />
+			<stat name="companion:speed" value="40" bonus="base" />
+			<stat name="companion:speed:climb" value="30" bonus="base" />
+			<stat name="companion:speed:fly" value="40" bonus="base" />
+			<stat name="companion:perception:proficiency" value="companion:proficiency" bonus="base" />
+			<stat name="companion:perception:proficiency" value="companion:proficiency" bonus="double" />
+			<stat name="companion:stealth:proficiency" value="companion:proficiency" bonus="base" />
+		</rules>
+	</element>
+	<element name="Detect Invisibility" type="Companion Trait" source="Tales of Mir Hombrew Collection" id="ID_ALMIR_COMPANION_TRAIT_GOLDEN_BEAN_DETECT_INVISIBILITY">
+		<compendium display="false" />
+		<description>
+			<p>Within 60 feet of the Golden Bean, magical invisibility fails to conceal anything from his sight.</p>
+		</description>
+		<sheet>
+			<description>Within 60 ft. of the Golden Bean, magical invisibility fails to conceal anything from his sight.</description>
+		</sheet>
+	</element>
+	<element name="Keen Smell" type="Companion Trait" source="Tales of Mir Hombrew Collection" id="ID_ALMIR_COMPANION_TRAIT_GOLDEN_BEAN_KEEN_SMELL">
+		<compendium display="false" />
+		<description>
+			<p>The Golden Bean has Advantage on Wisdom (Perception) checks that rely on smell.</p>
+		</description>
+		<sheet>
+			<description>The Golden Bean has Advantage on Wisdom (Perception) checks that rely on smell.</description>
+		</sheet>
+	</element>
+	<element name="Poison Sense" type="Companion Trait" source="Tales of Mir Hombrew Collection" id="ID_ALMIR_COMPANION_TRAIT_GOLDEN_BEAN_POISON_SENSE">
+		<compendium display="false" />
+		<description>
+			<p>The Golden Bean can detect whether a substance is poisonous by taste, touch, or smell.</p>
+		</description>
+		<sheet>
+			<description>The Golden Bean can detect whether a substance is poisonous by taste, touch, or smell.</description>
+		</sheet>
+	</element>
+	<element name="Claws" type="Companion Action" source="Tales of Mir Hombrew Collection" id="ID_ALMIR_COMPANION_ACTION_GOLDEN_BEAN_CLAWS">
+		<compendium display="false" />
+		<description>
+			<p><i>Melee Attack Roll:</i> +4, reach 5 ft. <i>Hit:</i> 1 Slashing damage.</p>
+		</description>
+		<sheet>
+			<description>Melee Attack Roll: +4, reach 5 ft. Hit: 1 Slashing damage.</description>
+		</sheet>
+	</element>
+	<element name="The Golden Bean" type="Information" source="Tales of Mir Hombrew Collection" id="ID_ALMIR_INFORMATION_GOLDEN_BEAN_STATBLOCK">
+		<description>
+			<h4 style="margin-top:0px" />
+			<p style="margin-bottom:5px"><i>Tiny Celestial, Chaotic Feline</i></p>
+			<ul class="unstyled mb">
+				<li style="margin-bottom:-1em"><b>AC</b> 12</li>
+				<li style="text-align:right; margin-top:-1em"><b>Initiative</b> +2 (12)</li>
+				<li><b>HP</b> 5 (2d4)</li>
+				<li><b>Speed</b> 40 ft., Climb 30 ft., Fly 40 ft.</li>
+			</ul>
+			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
+				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
+				<tr><td><b>STR</b></td><td>3</td><td>-4</td><td>-4</td><td><b>DEX</b></td><td>15</td><td>+2</td><td>+2</td><td><b>CON</b></td><td>10</td><td>+0</td><td>+0</td></tr>
+				<tr><td><b>INT</b></td><td>11</td><td>+0</td><td>+0</td><td><b>WIS</b></td><td>12</td><td>+1</td><td>+1</td><td><b>CHA</b></td><td>12</td><td>+1</td><td>+1</td></tr>
+			</table>
+			<ul class="unstyled mb">
+				<li><b>Skills</b> Perception +5, Stealth +4</li>
+				<li><b>Immunities</b> Poison; Poisoned</li>
+				<li><b>Senses</b> Darkvision 60 ft., Passive Perception 15</li>
+				<li><b>Languages</b> Common</li>
+				<li><b>CR</b> 0 (XP 10; PB +2)</li>
+			</ul>
+			<h4 style="margin-top:5px">Traits</h4>
+				<p><b><i>Detect Invisibility.</i></b> Within 60 feet of the Golden Bean, magical invisibility fails to conceal anything from his sight.</p>
+				<p><b><i>Keen Smell.</i></b> The Golden Bean has Advantage on Wisdom (Perception) checks that rely on smell.</p>
+				<p><b><i>Poison Sense.</i></b> The Golden Bean can detect whether a substance is poisonous by taste, touch, or smell.</p>
+			<h4 style="margin-top:5px">Actions</h4>
+				<p><i><b>Claws.</b> Melee Attack Roll:</i> +4, reach 5 ft. <i>Hit:</i> 1 Slashing damage.</p>
+		</description>
+	</element>
+</elements>
